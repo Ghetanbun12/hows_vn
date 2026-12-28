@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+    --bg-canvas: #faf7f4;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f4eeea;
+    --border-warm: #e6dcd5;
+    --text-primary: #1e1819;
+    --text-muted: #6e6163;
+    --brand-burgundy: #6b1d2f;
+    --brand-burgundy-hover: #531523;
+    --brand-burgundy-soft: #f9eff1;
+    --brand-gold: #c59b5f;
+    font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+}
+
+.admin-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-warm);
+    border-radius: 1rem;
+    box-shadow: 0 1px 3px rgba(30, 24, 25, 0.04);
+}
+
+.admin-input {
+    width: 100%;
+    border-radius: 0.625rem;
+    border: 1px solid #d9cdc5;
+    background-color: #ffffff;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+    outline: none;
+}
+
+.admin-input:focus {
+    border-color: var(--brand-burgundy);
+    box-shadow: 0 0 0 3px rgba(107, 29, 47, 0.14);
+}
+
+.btn-burgundy {
+    background-color: var(--brand-burgundy);
+    color: #ffffff;
+    border-radius: 0.625rem;
+    font-weight: 500;
+    transition: background-color 150ms ease, transform 100ms ease;
+}
+
+.btn-burgundy:hover:not(:disabled) {
+    background-color: var(--brand-burgundy-hover);
+}
+
+.btn-burgundy:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}

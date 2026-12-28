@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+bin/
+obj/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
